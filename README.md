@@ -26,8 +26,8 @@ Al igual que en las demás unidades, cada actividad cuenta con su propia carpeta
 
 Contiene dos grupos de ejercitación:
 
-- **4.E1:** incluye diez ejercicios, identificados desde `4.E1.01` hasta `4.E1.10`.
-- **4.E2:** incluye diez ejercicios, identificados desde `4.E2.01` hasta `4.E2.10`.
+- **4.E1:** incluye diez ejercicios, identificados desde `Ejercicio-1` hasta `Ejercicio-20`.
+- **4.E2:** incluye diez ejercicios, identificados desde `Ejercicio-1` hasta `Ejercicio-20`.
 
 Cada ejercicio se encuentra organizado en una carpeta independiente y cuenta con sus respectivos archivos de código fuente, documentación y recursos complementarios.
 
@@ -44,9 +44,9 @@ Diseno_De_Software/
 ├── Unidad_2/
 │   │
 │   ├── 2.E1/
-│   │   ├── 2.E1.01/
-│   │   ├── 2.E1.02/
-│   │   ├── 2.E1.03/
+│   │   ├── Ejercicio-1/
+│   │   ├── Ejercicio-2/
+│   │   ├── Ejercicio-3/
 │   │   └── ...
 │   │
 │   └── 2.1.1/
@@ -54,41 +54,29 @@ Diseno_De_Software/
 ├── Unidad_3/
 │   │
 │   ├── 3.E1/
-│   │   ├── 3.E1.01/
-│   │   ├── 3.E1.02/
-│   │   ├── 3.E1.03/
+│   │   ├── Ejercicio-1/
+│   │   ├── Ejercicio-2/
+│   │   ├── Ejercicio-3/
 │   │   └── ...
 │   │
 │   └── 3.E2/
-│       ├── 3.E2.01/
-│       ├── 3.E2.02/
+│       ├── Ejercicio-1/
+│       ├── Ejercicio-2/
 │       └── ...
 │
 └── Unidad_4/
     │
     ├── 4.E1/
-    │   ├── 4.E1.01/
-    │   ├── 4.E1.02/
-    │   ├── 4.E1.03/
-    │   ├── 4.E1.04/
-    │   ├── 4.E1.05/
-    │   ├── 4.E1.06/
-    │   ├── 4.E1.07/
-    │   ├── 4.E1.08/
-    │   ├── 4.E1.09/
-    │   └── 4.E1.10/
+    │   ├── Ejercicio-1/
+    │   ├── Ejercicio-2/
+    │   ├── Ejercicio-3/
+    │   ├─ .....
     │
     └── 4.E2/
-        ├── 4.E2.01/
-        ├── 4.E2.02/
-        ├── 4.E2.03/
-        ├── 4.E2.04/
-        ├── 4.E2.05/
-        ├── 4.E2.06/
-        ├── 4.E2.07/
-        ├── 4.E2.08/
-        ├── 4.E2.09/
-        └── 4.E2.10/
+        ├── Ejercicio-1/
+        ├── Ejercicio-2/
+        ├── Ejercicio-3/
+        └── ...
 ```
 
 *Nota: la estructura de las Unidades 2 y 3 representa la organización prevista. Las carpetas y los ejercicios se irán incorporando a medida que avance la carga del material.*
@@ -106,6 +94,7 @@ Esta organización permite que cada actividad tenga su propio espacio de trabajo
 ## Herramientas utilizadas
 
 - **Java:** lenguaje de programación utilizado para desarrollar las soluciones.
+- **Visual Studio Code:** entorno de desarrollo integrado utilizado para escribir, organizar y ejecutar los programas en la primera unidad.
 - **IntelliJ IDEA:** entorno de desarrollo integrado utilizado para escribir, organizar y ejecutar los programas.
 - **Git:** sistema de control de versiones utilizado para registrar los cambios realizados.
 - **GitHub:** plataforma utilizada para alojar el repositorio y mantener organizado el material de la materia.
